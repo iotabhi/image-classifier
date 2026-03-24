@@ -20,7 +20,7 @@ A real-time image classification web app built with PyTorch and ResNet50, capabl
 ## How to Run Locally
 
 1. Clone the repo
-   git clone https://github.com/YOUR-USERNAME/image-classifier.git
+   git clone https://github.com/iotabhi/image-classifier-.git
    cd image-classifier
 
 2. Install dependencies
